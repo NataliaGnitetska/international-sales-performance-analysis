@@ -90,4 +90,8 @@ Sales show considerable fluctuations. Office Supplies remains the leading catego
 
 ### 7. Sales by Day of the Week
 
-Monday generates the highest revenue at 275.47 million, while Tuesday has the lowest at
+Monday generates the highest revenue at 275.47 million, while Tuesday has the lowest at 213.52 million. No significant difference between weekdays and weekends was observed. Therefore, there is no reason to make substantial changes to sales planning based solely on the day of the week; this factor should be considered as an additional indicator.
+
+### 8. ABC Analysis
+
+Products 8293 and 8681 are classified as Category A across all three metrics. Their availability should be ensured and inventory levels carefully monitored, as they make a significant contribution to units sold, revenue, and profit. Product 2103 is classified as Category C across all three metrics, so its role in the product assortment, associated support costs, and future sales potential should be reviewed.
