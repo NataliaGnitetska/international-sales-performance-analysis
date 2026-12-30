@@ -12,7 +12,7 @@ This project focuses on analyzing the performance of an international company op
 
 ## 📌 Dashboard Preview
 
-![Dashboard Preview](images/dashboard_preview.png)
+![Dashboard Preview](screenshots/dashboard_preview.png)
 
 ## 📌 Google Sheets Workbook
 
