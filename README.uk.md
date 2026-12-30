@@ -12,7 +12,7 @@ Google Sheets • Data Cleaning • Data Validation • VLOOKUP • Pivot Tables
 
 ## 📌 Попередній перегляд дашборду
 
-![Dashboard Preview](images/dashboard_preview.png)
+![Dashboard Preview](screenshots/dashboard_preview.png)
 
 ## 📌 Робоча книга
 
