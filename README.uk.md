@@ -16,7 +16,7 @@ Google Sheets • Data Cleaning • Data Validation • VLOOKUP • Pivot Tables
 
 ## 📌 Робоча книга
 
-[Google Sheets — International Sales Analysis](https://docs.google.com/spreadsheets/d/1ehOwBc-RHKrADfi4ZiTIc4NTmyuvVHJUJs2MacIEDVQ/edit?usp=sharing)
+[Google Sheets — International Sales Analysis](https://docs.google.com/spreadsheets/d/1a-SHFM4ze5ofRFAghmYz9vO7yZkemjJRqV_E1aJWoh0/edit?usp=sharing)
 
 Робоча книга містить вихідні дані, результати їх очищення, розрахунки, аналітичні таблиці та візуалізації.
 
