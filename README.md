@@ -1,5 +1,4 @@
-[Українська](README.uk.md) | [English](README.md)
-
+[English](README.md) | [Українська](README.uk.md)
 # International Sales Performance Analysis
 
 Google Sheets • Data Cleaning • Data Validation • VLOOKUP • Pivot Tables • KPI Calculation • ABC Analysis • Data Analysis • Data Visualization • Dashboard
